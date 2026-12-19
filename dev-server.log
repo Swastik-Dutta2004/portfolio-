@@ -1,0 +1,26 @@
+
+> swastik-dutta-portfolio@0.0.1 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.4:3000
+✓ Ready in 1902ms
+✓ Running next.config.ts took 124ms
+
+○ Compiling / ...
+ GET / 200 in 2.6s (next.js: 1100ms, application-code: 1522ms)
+ GET / 200 in 214ms (next.js: 6ms, application-code: 207ms)
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\dutta\\OneDrive\\Desktop\\website\\node_modules\\gsap\\dist\\Physics2DPlugin.min.js.map").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\dutta\\OneDrive\\Desktop\\website\\node_modules\\react-hook-form\\dist\\index.cjs.js.map").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (1.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\dutta\\OneDrive\\Desktop\\website\\node_modules\\.json-schema-traverse-XI95dgNi").
+✓ Compiled in 220ms
+✓ Compiled in 871ms
+ GET / 200 in 498ms (next.js: 67ms, application-code: 430ms)
+ GET / 200 in 144ms (next.js: 3ms, application-code: 141ms)
+✓ Compiled in 371ms
+ GET / 200 in 546ms (next.js: 11ms, application-code: 534ms)
+✓ Compiled in 113ms
+✓ Compiled in 146ms
+ GET / 200 in 171ms (next.js: 4ms, application-code: 167ms)
+ GET /robots.txt 404 in 495ms (next.js: 421ms, application-code: 75ms)
